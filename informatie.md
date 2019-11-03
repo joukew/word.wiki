@@ -77,6 +77,8 @@ Inleiding
 1.1 Opdrachtnemer
 Mijn naam is Jouke Wijngaard een applicatie- en mediaontwikkelaar die voornamelijk webapplicaties ontwikkeld voor allerlei diverse opdrachtgevers en als werknemer werkt bij het bedrijf YellowDuck. YellowDuck is een bedrijf die mensen helpt met het realiseren van hun visie zoals: het realiseren van webapplicaties, native applicaties, hybride applicaties, search engine optimizing, beheer, onderhoud en het geven van consult hierover. Aangezien ik naast andere opgelegde opdrachten genoeg tijd heb voor nog een andere opdracht heeft YellowDuck op basis van dit feit en op basis van de inhoud van deze opdracht mij voor deze opdracht aangesteld. 
 
+De webapplicatie wordt gemaakt met de waterval methode.
+
 1.2 Doelstelling/Taken
 De doelen omvatten: om de leerling iets te leren over symfony. 
 De doelen omvatten: online kunnen reserveren van boeketten en bloempotten, vactures van reserveringen op de website en in de mail kunnen zien.
