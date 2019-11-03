@@ -13,10 +13,15 @@ Projectplan
 
 
 Forum
+
 Naam:			Jouke Wijngaard
+
 Leerlingnummer: 	1032350
+
 Datum:			3-10-2019
+
 Versie: 			0.1
+
 
 
 
@@ -26,12 +31,19 @@ Inhoudsopgave
 
 
 Inleiding	3
+
 Doelstellingen	3
+
 Betrokkenen	3
+
 Benodigdheden	3
+
 Takenlijst	3
+
 Planning	3
+
 Risico’s	4
+
 Projectgrenzen	4
 
 
@@ -57,26 +69,28 @@ Projectgrenzen	4
 
 
 
+
 Inleiding
+
 De opdracht is om een reserveringen systeem te maken van het reserveren van boeketen en bloempotten. 
 Dit document betreft het projectplan voor de ontwikkeling van een webapplicatie voor het bedrijf Flowerpower. Verder omvat dit document de doestelingen, de betrokkenen, de benodigdheden, de takenlijst, de planning, de risico’s en de projectgrenzen. 
 
 Doelstellingen
+
 De doelstellingen van dit project omvat onder andere: 
 
-tijdsbesparing: het implementeren van dit systeem zorgt dat er minder tijd ten kosten gaat aan het opstellen van contracten, het zoeken van gegevens, een backup maken van de gegevens en het wachten op een aanvraag voor het huren van producten.
+- tijdsbesparing: het implementeren van dit systeem zorgt dat er minder tijd ten kosten gaat aan het opstellen van contracten, het zoeken van gegevens, een backup maken van de gegevens en het wachten op een aanvraag voor het huren van producten.
 - ruimtebesparing: het implementeren van dit systeem zorgt dat gegevens opslaan op papier niet meer hoeft. De gegevens worden opgeslagen in een database wat minder fysieke ruimte inneemt dan het bewaren van een grote hoeveelheid papieren documenten in kantoorkasten.
 - geldbesparing: het implementeren van dit systeem zorgt dat er meer geld word bespaard door de aankoop van papier en kantoorkasten te verminderen.
 - efficientie en veiligheid: het implementeren van dit systeem zorgt dat op een logische en snelle manier gegevens opgeslagen worden in databases die gemakkelijk gegevens kunnen ophalen, backups kunnen maken van deze gegevens, gegevens kunnen wijzigen en uiteindelijk ze veel mogelijk voorkomen dat gegevens kwijtraken.
 
-De doestellingen van dit project omvat onder andere:
 
-
-De klant heeft als doestelling om de reservering te automatiseren, 
 Betrokkenen
+
 Degene die betrokken zullen zijn of al betrokken zijn bij de ontwikkeling van dit project worden hier in een overzicht weergegeven met naam, functie, telefoonnr en email adres.
 
 Overzicht: 
+
 naam	functie	telefoonnr	email
 Jouke Wijngaard	Ontwikkelaar	0623129146	j.wijngaard@yellowduck.nl
 Henry Robben	Directeur Flowerpower	0622419043	H.Robben@flowerpower.nl
@@ -158,15 +172,19 @@ Hier bevind zich een overzicht van risico’s die zich tijdens het project kunne
 
 Overzicht: 
 risico	preventie
+
 Ziek	Vitamines innemen, goed ontbijten, goed hydrateren en goed aankleden.
+
 Dataverlies	Het bijhouden van backups en version control met behulp van github
+
 Communicatiefout	Alles zoveel mogelijk opschrijven zodat men niks kan vergeten op slack of met pen en papier.
+
 Tijdnood	Van te voren een goede planning maken en alle taken op tijd afronden. In het ergste geval moeten vragen voor meer tijd.
 
 Projectgrenzen
+
 Projectgrenzen omvat alle punten die men specifiek niet in het project gaat realiseren.
 
-Projectgrenzen
 - alleen symfony wordt er gebruik bij het ontwikkelen van het project
 
 - er wordt geen logo gemaakt
