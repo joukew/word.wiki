@@ -9,7 +9,9 @@ Na het bekijken van de IB's heb  ik de volgende tips en opmerkingen.
 * De andere hoofdstukken moeten kort en duidelijk de hoofstuk naam uitdragen, dus het 'bedrijf' gaat over het bedrijf van de klant en daarin laat je als opdracht-nemer zien dat je begrepen hebt hoe het bedrijf in elkaar zit en weet wat je moet doen om een mooie internet app te maken.
 * De layout is zeer belangrijk, een klant kan daar op afknappen en je alsnog bedanken met alle ongemakken en problemen vandien.
 * bij de Moscow beschrijf je kort en duidelijk wat je wel en niet doet.
-Moscow.
+
+Moscow
+
 * alles standaard pagina's zoals de meesten van jullie wel kunnen beschrijven.
 * vergeet niet de admin rapporten te vermelden en te beschrijven (jaar, maand, week overzicht totaal en per vestiging).
 * vergeet niet de bestellijsten per vestiging te benoemen zodat de klant weet dan personeel lijsten kan uitdraaien van bestellingen van vandaag, week en maand.
